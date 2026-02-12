@@ -8,7 +8,7 @@
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "homepage": "https://developer-yasir.github.io/profile-card",
+    "homepage": "https://futuronic0.github.io/profile-card",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist"
   },
